@@ -1,0 +1,19 @@
+{
+  "version": "1.48.45",
+  "notes": [
+    "Dùng thử còn 7 ngày. Hết dùng thử thì bấm \"Gửi yêu cầu kích hoạt\" để người bán cấp key thẳng tới máy",
+    "Bỏ nút gửi qua Zalo, giữ nút Sao chép mã máy"
+  ],
+  "apk": {
+    "arm64-v8a": {
+      "file": "CamScout-1.48.45-arm64-v8a.apk",
+      "size": 20663252,
+      "sha256": "481c280cfd9272cd7d046116facbcecae87c92971cfca891af35c69272988c23"
+    },
+    "armeabi-v7a": {
+      "file": "CamScout-1.48.45-armeabi-v7a.apk",
+      "size": 19879144,
+      "sha256": "a5dd8159836b6ee1853b1969952a3767020d6850d3e32f79f039eaf5b7a1c39c"
+    }
+  }
+}
