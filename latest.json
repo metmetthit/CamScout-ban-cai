@@ -1,0 +1,18 @@
+{
+  "version": "1.59.2",
+  "notes": [
+    "Theo dõi trực tiếp: vài camera cùng switch rớt gần như cùng lúc thì gộp thành một dòng và báo nghi switch, không còn ghi \"rớt riêng\""
+  ],
+  "apk": {
+    "arm64-v8a": {
+      "file": "CamScout-1.59.2-arm64-v8a.apk",
+      "size": 20891120,
+      "sha256": "3635f215304adb01f19b1596129a8f6ce2c5a06f4b0de8b6be9765e9aa3e66e0"
+    },
+    "armeabi-v7a": {
+      "file": "CamScout-1.59.2-armeabi-v7a.apk",
+      "size": 20116584,
+      "sha256": "b6801b6ac8589b6bb6d6ab113a3eedb7daa5d6a37d60d9108866c33db0c39e1d"
+    }
+  }
+}
